@@ -1,0 +1,7 @@
+{
+    "require": {
+        "mpdf/mpdf": "^8.3",
+        "phpoffice/phpspreadsheet": "^5.5",
+        "mpdf/qrcode": "^1.2"
+    }
+}
